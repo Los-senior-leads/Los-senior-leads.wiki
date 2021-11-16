@@ -1,4 +1,5 @@
 # Introducción 
+La alcaldía de Santa Cruz requiere un sistema informático, el cual pueda ser una plataforma web para la administración de edificios y dependencias. Este sistema funciona para varias unidades administrativas de forma independiente y este almacena todos los datos en una sola base de datos. 
 
 # Objetivo del proyecto
 
