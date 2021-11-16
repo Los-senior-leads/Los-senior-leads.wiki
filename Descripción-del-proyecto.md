@@ -15,3 +15,7 @@ El producto a entregarse contará con:
 * Se entregará manual de usuario del código fuente para uso técnico del programador o desarrollador. (un documento)
 
 # Usuarios 
+Los únicos usuarios que tendrán accesibilidad a este sistemas son los siguientes:
+- **Administrador de unidades administrativas :** tiene permisos de creación, dar de baja, dar de alta, modificar, revertir y consultar. 
+- **Administrador de modulo de edificio:** tiene permisos de creación, dar de baja, dar de alta, revertir, cambiar código, modificar y consultar.
+- **Técnico:** Se encarga de verificar que todo el sistema funcione de acuerdo a lo que se espera, si existe algún defecto al momento de utilizar la página web, entonces el técnico deberá acudir inmediatamente para poder arreglarlo.
