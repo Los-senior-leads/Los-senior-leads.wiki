@@ -1,7 +1,7 @@
 # Welcome to the Los-senior-leads wiki!
 
 <p align="center">
-  <img title="LogoUPB" src="https://sites.google.com/site/chapterupb/_/rsrc/1384027206909/project-definition/logo.png" />
+  <img title="LogoUPB" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFqc7RvO4j6xczQtnBNvXSWY2MORa_cuFxQxxefJ5olFobnLaEueSl53JKlEZNtLea7D0&usqp=CAU" />
 </p>   
 
 Miembros:
