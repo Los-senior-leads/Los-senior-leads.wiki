@@ -1,5 +1,5 @@
 # Introducción 
-La alcaldía de Santa Cruz requiere un sistema informático, el cual pueda ser una plataforma web para la administración de edificios y dependencias. Este sistema funciona para varias unidades administrativas de forma independiente y este almacena todos los datos en una sola base de datos. 
+En la actualidad la alcaldía de Santa Cruz cuenta con unidades independientes de recursos humanos, donde todos trabajan bajo los mismos procedimientos y normativas, pero cada una de estas unidades administra sus recursos humanos de forma independiente. Es por eso que el Gobiernos Autónomo municipal de santa Cruz requiere un sistema de administración, control y seguimiento de recursos humanos, el cual pueda ser una plataforma web para la administración de edificios y dependencias. Este sistema funciona para varias unidades administrativas de forma independiente y este almacena todos los datos en una sola base de datos. 
 
 # Objetivo del proyecto
 
