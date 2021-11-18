@@ -3,6 +3,7 @@ En la actualidad la alcaldía de Santa Cruz cuenta con unidades independientes d
 
 # Objetivo del proyecto
 Desarrollar un nuevo sistema computarizado en la web que permita a los usuarios administrar, controlar y obtener información sobre los recursos humanos de las diferentes unidades administrativas desde cualquier dispositivo. 
+
 Link del contrato original: https://bit.ly/3wXjQB6
 
 # Requerimientos generales 
