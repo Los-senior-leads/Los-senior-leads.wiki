@@ -1,3 +1,0 @@
-# Introducción
-
-# Casos de uso
